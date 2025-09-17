@@ -1,0 +1,36 @@
+# Go build artifacts
+/bin/
+/obj/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go modules
+/go.sum
+/go.mod
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Migrations (optional: you might want to keep them)
+/migrations/*.down.sql
+
+# Docker
+docker-compose.override.yml
+!/file_va
